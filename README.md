@@ -1,6 +1,6 @@
 # Dennis Alejandro Gonzalez Carrillo
 
-**Desarrollador Backend / Full Stack — El Salvador 🇸🇻**
+**Desarrollador Backend / Full Stack**
 
 Desarrollador de software enfocado en la lógica de **Backend**, diseño de bases de datos y desarrollo de APIs RESTful. Me destaco por un enfoque metódico y estructurado, priorizando la optimización de procesos, el código limpio y la eficiencia en el rendimiento de los sistemas. Cuento con formación técnica e ingeniería, aplicando esta visión en el desarrollo de plataformas web, móviles y sistemas de gestión.
 
@@ -24,6 +24,9 @@ Desarrollador de software enfocado en la lógica de **Backend**, diseño de base
 
 **Asistente de Logística y Facturación** — *Inversiones AGL* *(Dic. 2024 – 2026)*
 * Gestión de documentos comerciales, verificación contable (IVA, registros) y soporte administrativo.
+
+**Pasantía de Soporte Técnico (6 meses)** — *Asamblea Legislativa de El Salvador*
+* Diagnóstico, mantenimiento preventivo y correctivo de equipos de cómputo, atención a incidencias de usuarios y soporte de infraestructura de red local.
 
 ---
 
