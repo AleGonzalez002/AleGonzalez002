@@ -8,12 +8,18 @@ Desarrollador de software enfocado en la lógica de **Backend**, diseño de base
 
 ## 🚀 Proyectos destacados
 
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **[UEES-ID-DIGITAL-BACKEND](https://github.com/Jhonnyy0/UEES-ID-DIGITAL-BACKEND)** | API backend estructurada en capas para automatizar la gestión de citas y emisión de carnet digital. Incluye autenticación JWT y correos automáticos. | C# · .NET · Layered Architecture · JWT · SQL Server |
+| **[MarketUEES](https://github.com/Jhonnyy0/MarketUEES)** | Marketplace para la comunidad universitaria desarrollado bajo Clean Architecture con bases NoSQL y contenedorizado en Docker. | C# · .NET Core · MongoDB · Cassandra · Docker |
+| **[Sport Development Web_Api](https://github.com/AleGonzalez002/Sport_Development_Nativo)** | Plataforma web backend y panel administrativo para la gestión de órdenes, catálogo de productos, seguimiento de clientes y analítica en el sector deportivo. | PHP · JavaScript · HTML5 · Bootstrap · MySQL · PHPMailer |
+| **[Sport Development Mobile](https://github.com/AleGonzalez002/Sport_Development_Nativo_Movil)** | Aplicación móvil nativa para e-commerce deportivo que consume los servicios y base de datos de Sport Development Nativo. Incluye flujo completo de usuario y gestión de carrito. | React Native · Expo · JavaScript · REST APIs · SQL |
 ---
 
 ## 🛠️ Stack Tecnológico
 
 * **Backend:** C# (.NET / ASP.NET Core) · PHP · Node.js · APIs RESTful · Entity Framework Core
-* **Bases de datos & Cloud:** MySQL · SQL Server · Firebase · Google Cloud · PostgreSQL · MongoDB · Cassandra
+* **Bases de datos & Cloud:** MySQL · SQL Server · Firebase · Google Cloud · Oracle Cloud · PostgreSQL · MongoDB · Cassandra
 * **Lenguajes:** C# · PHP · JavaScript · TypeScript · SQL · Python · Java · Kotlin
 * **Frontend & Móvil:** React Native · React · HTML5 / CSS3 · Bootstrap
 * **Herramientas & Entornos:** Docker · Git/GitHub · VS Code · Postman · XAMPP · Linux (Ubuntu) · Windows Server · VirtualBox
